@@ -54,7 +54,10 @@
 | **Al Hullah** | E-commerce platform on a custom PHP MVC framework with bKash & card payment gateway and courier API integration. | [alhullah.com](https://alhullah.com) • `PHP` `MySQL` |
 | **Polli Fresh BD** | Custom MVC e-commerce store with integrated inventory, purchase, and accounting management. | [pollifreshbd.com](https://pollifreshbd.com) • `PHP` `MySQL` |
 | **Buying Agent Commission System** | Multi-tenant SaaS with REST API, PO-wise commission tracking, and export reporting. | `PHP 8` `MySQL 8` `REST API` |
+| **LPG Merchant ERP** | Double-entry accounting with a 4–5 level chart of accounts, multi-warehouse and multi-outlet inventory and sales. | `PHP` `MySQL` `ERP` |
 | **Tailoring Shop Management** | Progressive web app for customer measurements, fabric tracking, worker wages, and thermal printing. | `PHP 8` `MySQL` `PWA` |
+| **Swadesh IT** | Company website designed and built solo with PHP and MySQL. | [swadeshitbd.com](https://swadeshitbd.com) • `PHP` `MySQL` |
+| **10 Takar Sheba** | Website for a charity organization, built with PHP and MySQL. | [10takarsheba.com](https://10takarsheba.com) • `PHP` `MySQL` |
 | **SAIQBD** | Personal agency website showcasing completed projects and services. | [saiqbd.com](https://saiqbd.com) |
 
 *Other business systems built:* Double-entry accounting, Inventory & POS, LPG distribution, Hospital, Madrasa, Mosque, and Hajj-Umrah agency management.
