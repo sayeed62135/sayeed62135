@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" fill="none">
+  <defs>
+    <linearGradient id="secTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <clipPath id="secClip">
+      <rect width="1200" height="332" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#secClip)">
+    <rect width="1200" height="332" rx="16" fill="#F8FAFC"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#secTop)"/>
+
+    <!-- Header -->
+    <text x="36" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#059669">VERIFIED ACADEMIC CREDENTIAL  &#183;  DIPTI (89TH BATCH)</text>
+    <text x="36" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#0F172A">Diploma in Cyber Security &amp; IT Infrastructure (DCSII)</text>
+    <text x="36" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#475569">Daffodil International Professional Training Institute  &#183;  Session 2025&#8211;2026  &#183;  Top of Batch</text>
+
+    <!-- Summary pill right -->
+    <rect x="910" y="34" width="254" height="50" rx="12" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="1037" y="57" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="800" text-anchor="middle" fill="#059669">GRADE A+  &#183;  90% AVG</text>
+    <text x="1037" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="middle" fill="#475569">Grand Total: 448 / 500</text>
+
+    <line x1="36" y1="104" x2="1164" y2="104" stroke="#EDF2F7" stroke-width="1"/>
+
+    
+  <g>
+    <text x="36" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Digital Forensics</text>
+    <rect x="262" y="116" width="780" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="262" y="116" width="756.6" height="12" rx="6" fill="#10B981">
+      <animate attributeName="width" from="0" to="756.6" dur="0.70s" fill="freeze"/>
+    </rect>
+    <text x="1060" y="127" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#0F172A">97%</text>
+    <rect x="1110" y="111" width="44" height="22" rx="6" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1132" y="126" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#059669">A+</text>
+  </g>
+  <g>
+    <text x="36" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Ethical Hacking</text>
+    <rect x="262" y="152" width="780" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="262" y="152" width="733.2" height="12" rx="6" fill="#38BDF8">
+      <animate attributeName="width" from="0" to="733.2" dur="0.82s" fill="freeze"/>
+    </rect>
+    <text x="1060" y="163" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#0F172A">94%</text>
+    <rect x="1110" y="147" width="44" height="22" rx="6" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1132" y="162" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#059669">A+</text>
+  </g>
+  <g>
+    <text x="36" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">MikroTik Networking</text>
+    <rect x="262" y="188" width="780" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="262" y="188" width="702.0" height="12" rx="6" fill="#6366F1">
+      <animate attributeName="width" from="0" to="702.0" dur="0.94s" fill="freeze"/>
+    </rect>
+    <text x="1060" y="199" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#0F172A">90%</text>
+    <rect x="1110" y="183" width="44" height="22" rx="6" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1132" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#059669">A+</text>
+  </g>
+  <g>
+    <text x="36" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Cloud Computing</text>
+    <rect x="262" y="224" width="780" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="262" y="224" width="678.6" height="12" rx="6" fill="#0EA5E9">
+      <animate attributeName="width" from="0" to="678.6" dur="1.06s" fill="freeze"/>
+    </rect>
+    <text x="1060" y="235" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#0F172A">87%</text>
+    <rect x="1110" y="219" width="44" height="22" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1132" y="234" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0284C7">A</text>
+  </g>
+  <g>
+    <text x="36" y="271" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Penetration Testing</text>
+    <rect x="262" y="260" width="780" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="262" y="260" width="624.0" height="12" rx="6" fill="#8B5CF6">
+      <animate attributeName="width" from="0" to="624.0" dur="1.18s" fill="freeze"/>
+    </rect>
+    <text x="1060" y="271" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#0F172A">80%</text>
+    <rect x="1110" y="255" width="44" height="22" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1132" y="270" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0284C7">A</text>
+  </g>
+
+    <line x1="36" y1="294" x2="1164" y2="294" stroke="#EDF2F7" stroke-width="1"/>
+    <text x="36" y="317" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#475569">Applied in Production:  Role-Based Access Control (RBAC)  &#183;  Session Security  &#183;  Input Validation  &#183;  Server Hardening  &#183;  Automated Backups</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="331" rx="15.5" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

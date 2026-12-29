@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="114" viewBox="0 0 1200 114" fill="none">
+
+  <g transform="translate(0.0, 0)">
+    <rect width="286.5" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="24" y="0" width="52" height="3" rx="1.5" fill="#0284C7"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#0F172A">50+</text>
+    <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0284C7">WEBSITES DELIVERED</text>
+    <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Custom &amp; client production sites</text>
+  </g>
+  <g transform="translate(304.5, 0)">
+    <rect width="286.5" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="24" y="0" width="52" height="3" rx="1.5" fill="#4F46E5"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#0F172A">10+</text>
+    <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#4F46E5">BUSINESS SYSTEMS</text>
+    <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">ERP · SaaS · Accounting · PWA</text>
+  </g>
+  <g transform="translate(609.0, 0)">
+    <rect width="286.5" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="24" y="0" width="52" height="3" rx="1.5" fill="#059669"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#0F172A">90%</text>
+    <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#059669">CYBER SECURITY (A+)</text>
+    <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">DIPTI DCSII · 448 / 500 marks</text>
+  </g>
+  <g transform="translate(913.5, 0)">
+    <rect width="286.5" height="114" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="24" y="0" width="52" height="3" rx="1.5" fill="#D97706"/>
+    <text x="24" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#0F172A">42</text>
+    <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#D97706">PUBLIC REPOSITORIES</text>
+    <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Documented with live previews</text>
+  </g>
+</svg>

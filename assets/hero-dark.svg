@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="65%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%" gradientTransform="translate(220 30) scale(480 230) translate(-0.5 -0.5)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%" gradientTransform="translate(1020 300) scale(420 220) translate(-0.5 -0.5)" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameAccent" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#1E2A3A" opacity="0.55"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="330" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="330" rx="18" fill="url(#bgGrad)"/>
+    <rect width="1200" height="330" fill="url(#dots)"/>
+    <rect width="1200" height="330" fill="url(#glow1)"/>
+    <rect width="1200" height="330" fill="url(#glow2)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#topAccent)"/>
+
+    <!-- Subtle decorative geometric rings (right corner) -->
+    <circle cx="1110" cy="60" r="180" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    <circle cx="1110" cy="60" r="120" stroke="#10B981" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 6"/>
+
+    <!-- Status pill -->
+    <rect x="56" y="44" width="332" height="30" rx="15" fill="#062F24" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="76" cy="59" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="90" y="63.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#10B981">AVAILABLE FOR REMOTE &amp; GLOBAL ROLES</text>
+
+    <!-- Main Identity -->
+    <text x="56" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="#F1F5F9">Mohammad Sayeed</text>
+    <rect x="56" y="154" width="84" height="3.5" rx="2" fill="url(#nameAccent)"/>
+
+    <!-- Subtitle -->
+    <text x="56" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.3" fill="#CBD5E1">Security-Focused Full-Stack Web &amp; Software Developer</text>
+
+    <!-- Tech & Credential line (exact tspan spacing) -->
+    <text x="56" y="227" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" xml:space="preserve"><tspan font-weight="500" fill="#38BDF8">PHP (Custom MVC)</tspan><tspan fill="#5B6B82">  &#183;  </tspan><tspan font-weight="500" fill="#38BDF8">MySQL 8</tspan><tspan fill="#5B6B82">  &#183;  </tspan><tspan font-weight="500" fill="#38BDF8">Oracle APEX</tspan><tspan fill="#5B6B82">  &#183;  </tspan><tspan font-weight="600" fill="#10B981">Cyber Security (A+)</tspan></text>
+
+    <!-- Metadata bar (exact tspan spacing) -->
+    <line x1="56" y1="262" x2="680" y2="262" stroke="#243041" stroke-width="1"/>
+    <text x="56" y="290" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" xml:space="preserve"><tspan fill="#8B9BB0">Dhaka, Bangladesh</tspan><tspan fill="#5B6B82">  |  </tspan><tspan fill="#8B9BB0">Programmer @ Swadesh IT</tspan><tspan fill="#5B6B82">  |  </tspan><tspan fill="#8B9BB0">saiqbd.com</tspan><tspan fill="#5B6B82">  |  </tspan><tspan fill="#8B9BB0">@sayeed62135</tspan></text>
+
+    <!-- Right-side Profile Manifest Card -->
+    <rect x="742" y="42" width="402" height="246" rx="14" fill="#0F141C" stroke="#243041" stroke-width="1"/>
+    <!-- Window bar -->
+    <rect x="742" y="42" width="402" height="36" rx="14" fill="#131922"/>
+    <rect x="742" y="64" width="402" height="14" fill="#131922"/>
+    <line x1="742" y1="78" x2="1144" y2="78" stroke="#243041" stroke-width="1"/>
+    <circle cx="764" cy="60" r="5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="781" cy="60" r="5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="798" cy="60" r="5" fill="#10B981" opacity="0.85"/>
+    <text x="822" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8B9BB0">developer.profile.json</text>
+
+    <!-- JSON Code Content -->
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve">
+      <text x="766" y="106" fill="#64748B">{</text>
+      <text x="786" y="130"><tspan fill="#7DD3FC">"stack"</tspan><tspan fill="#64748B">:     </tspan><tspan fill="#6EE7B7">"PHP 8 · MySQL · Oracle"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="154"><tspan fill="#7DD3FC">"delivered"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#6EE7B7">"50+ sites · 10+ systems"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="178"><tspan fill="#7DD3FC">"security"</tspan><tspan fill="#64748B">:  </tspan><tspan fill="#6EE7B7">"DCSII · 90% Avg (A+)"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="202"><tspan fill="#7DD3FC">"systems"</tspan><tspan fill="#64748B">:   </tspan><tspan fill="#6EE7B7">"ERP · SaaS · E-Com · PWA"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="226"><tspan fill="#7DD3FC">"defense"</tspan><tspan fill="#64748B">:   </tspan><tspan fill="#6EE7B7">"RBAC · OWASP · Backups"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="250"><tspan fill="#7DD3FC">"verified"</tspan><tspan fill="#64748B">:  </tspan><tspan fill="#10B981" font-weight="600">true</tspan></text>
+      <text x="766" y="274" fill="#64748B">}</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="329" rx="17.5" stroke="#243041" stroke-width="1"/>
+</svg>

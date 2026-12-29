@@ -1,88 +1,229 @@
-<h1 align="center">Hi 👋, I'm Mohammad Sayeed</h1>
-<h3 align="center">Security-Focused Full-Stack Web & Software Developer (PHP, MySQL) • Cyber Security & IT Infrastructure</h3>
-
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                          HERO BANNER (AUTO THEME)                      -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 <p align="center">
-  <a href="https://linkedin.com/in/mohammad-sayeed-vai" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://saiqbd.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-SAIQBD-111827?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:sayedurrahman62135@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Mohammad Sayeed — Security-Focused Full-Stack Web &amp; Software Developer" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </p>
 
----
-
-### 👨‍💻 About Me
-
-- 🔭 Currently working as a **Programmer at Swadesh IT** (July 2025 – Present), building websites and business software with **PHP & MySQL**.
-- 🚀 Independently built **50+ websites** and **10+ software systems** — from custom e-commerce platforms to double-entry accounting, ERP & multi-tenant SaaS.
-- 🔐 **Not just a typical developer:** Holder of a 1-year **Diploma in Cyber Security & IT Infrastructure (DIPTI, Grade A+, 90% avg)** covering **Ethical Hacking (94%), Digital Forensics (97%), Penetration Testing (80%), MikroTik Networking (90%), and Cloud Computing (87%)**.
-- 🛡️ Strong focus on **security-first development** — RBAC, session security, input validation, server/database hardening, and automated backups.
-- 💬 Ask me about **PHP (Custom MVC), MySQL, Oracle APEX, Web Security, API/Payment Gateway Integration, and Deployment**.
-
----
-
-### 🛡️ Cyber Security & IT Infrastructure
-
-**Diploma in Cyber Security & IT Infrastructure (DCSII)** — *Daffodil International Professional Training Institute (DIPTI), 2025–2026*  
-**Result:** **Grade A+ (90% Average | 448/500 — Top of Batch)**
-
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-94%25_(A+)-B91C1C?style=flat-square)
-![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-97%25_(A+)-1D4ED8?style=flat-square)
-![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-80%25_(A)-7C3AED?style=flat-square)
-![MikroTik](https://img.shields.io/badge/MikroTik_Networking-90%25_(A+)-0F766E?style=flat-square)
-![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-87%25_(A)-0284C7?style=flat-square)
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Languages & Web**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL%2FPL--SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
-
-**Databases & Platforms**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle_Database_%26_APEX-F80000?style=flat-square&logo=oracle&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
-**Tools & Practices**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Live / Stack |
-| :--- | :--- | :--- |
-| **Al Hullah** | E-commerce platform on a custom PHP MVC framework with bKash & card payment gateway and courier API integration. | [alhullah.com](https://alhullah.com) • `PHP` `MySQL` |
-| **Polli Fresh BD** | Custom MVC e-commerce store with integrated inventory, purchase, and accounting management. | [pollifreshbd.com](https://pollifreshbd.com) • `PHP` `MySQL` |
-| **Buying Agent Commission System** | Multi-tenant SaaS with REST API, PO-wise commission tracking, and export reporting. | `PHP 8` `MySQL 8` `REST API` |
-| **LPG Merchant ERP** | Double-entry accounting with a 4–5 level chart of accounts, multi-warehouse and multi-outlet inventory and sales. | `PHP` `MySQL` `ERP` |
-| **Tailoring Shop Management** | Progressive web app for customer measurements, fabric tracking, worker wages, and thermal printing. | `PHP 8` `MySQL` `PWA` |
-| **Swadesh IT** | Company website designed and built solo with PHP and MySQL. | [swadeshitbd.com](https://swadeshitbd.com) • `PHP` `MySQL` |
-| **10 Takar Sheba** | Website for a charity organization, built with PHP and MySQL. | [10takarsheba.com](https://10takarsheba.com) • `PHP` `MySQL` |
-| **SAIQBD** | Personal agency website showcasing completed projects and services. | [saiqbd.com](https://saiqbd.com) |
-
-*Other business systems built:* Double-entry accounting, Inventory & POS, LPG distribution, Hospital, Madrasa, Mosque, and Hajj-Umrah agency management.
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayeed62135&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayeed62135&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <a href="https://saiqbd.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-saiqbd.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mohammad-sayeed-vai" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sayedurrahman62135@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sayeed62135?tab=repositories"><img src="https://img.shields.io/badge/Repositories-42_Public-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                              KPI STRIP                                 -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sayeed62135&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+    <img alt="Key Metrics: 50+ Websites, 10+ Business Systems, 90% Cyber Security A+, 42 Public Repositories" src="./assets/metrics-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<br/>
+
+## About
+
+I build **production web platforms and business software** end-to-end — from database architecture and custom MVC backends to payment gateway integrations, server hardening, and automated backups. Currently working as a **Programmer at Swadesh IT** (July 2025 – Present), based in **Dhaka, Bangladesh**.
+
+What differentiates my engineering is pairing full-stack execution with a **1-year Diploma in Cyber Security & IT Infrastructure (DIPTI, Grade A+, 90% average)** — treating role-based access control, session security, input validation, and infrastructure resilience as defaults rather than afterthoughts.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Cyber Security &amp; IT Infrastructure
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/security-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/security-light.svg" />
+    <img alt="DIPTI DCSII Final Exam Scorecard — Grade A+ (90% Average, 448/500)" src="./assets/security-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Production Systems &amp; Case Studies
+
+| System | Architecture &amp; Business Impact | Stack | Link |
+| :--- | :--- | :--- | :---: |
+| **Al Hullah** | Custom PHP MVC e-commerce store with bKash &amp; card payment gateways and courier API automation. | `PHP` `MySQL` `API` | [Live](https://alhullah.com) |
+| **Polli Fresh BD** | Full e-commerce platform paired with integrated inventory, purchase, and accounting management. | `PHP MVC` `MySQL` | [Live](https://pollifreshbd.com) |
+| **Buying Agent Commission** | Multi-tenant SaaS with REST API, PO-wise commission tracking, and exportable financial reports. | `PHP 8` `MySQL 8` `REST` | Private |
+| **LPG Merchant ERP** | Double-entry accounting with 4–5 level chart of accounts, multi-warehouse &amp; multi-outlet inventory. | `PHP` `MySQL` `ERP` | Private |
+| **Tailoring Shop Management** | Progressive Web App for measurements, fabric tracking, worker wages, and thermal receipt printing. | `PHP 8` `MySQL` `PWA` | [Demo](https://sayeed62135.github.io/tailor_app/) |
+| **Swadesh IT** | Official corporate website designed and engineered solo from scratch. | `PHP` `MySQL` | [Live](https://swadeshitbd.com) |
+| **10 Takar Sheba** | Charity organization web platform with clear donation &amp; campaign presentation. | `PHP` `MySQL` | [Live](https://10takarsheba.com) |
+| **SAIQBD** | Personal agency website presenting software capabilities and delivered portfolio. | `Full-Stack` | [Live](https://saiqbd.com) |
+
+<sub><b>Additional systems engineered:</b> Double-entry accounting, Inventory &amp; POS, LPG distribution, Hospital, Madrasa, Mosque, and Hajj-Umrah agency management.</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Selected Open-Source Showcase
+
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/swit_new_site">
+        <img src="https://raw.githubusercontent.com/sayeed62135/swit_new_site/main/docs/screenshot.png" alt="Swadesh IT Enterprise Redesign" width="100%" />
+      </a>
+      <br/>
+      <strong>Swadesh IT Redesign</strong><br/>
+      <sub>Enterprise Software · Bootstrap</sub><br/>
+      <a href="https://sayeed62135.github.io/swit_new_site/">Live Demo</a> &middot; <a href="https://github.com/sayeed62135/swit_new_site">Source</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/bmw">
+        <img src="https://raw.githubusercontent.com/sayeed62135/bmw/main/docs/screenshot.png" alt="Executive Motors BMW Bangladesh" width="100%" />
+      </a>
+      <br/>
+      <strong>BMW Bangladesh</strong><br/>
+      <sub>React · TypeScript · Vite</sub><br/>
+      <a href="https://github.com/sayeed62135/bmw">Source</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/tailor_app">
+        <img src="https://raw.githubusercontent.com/sayeed62135/tailor_app/main/docs/screenshot.png" alt="Smart Tailors SaaS Landing Page" width="100%" />
+      </a>
+      <br/>
+      <strong>Smart Tailors</strong><br/>
+      <sub>SaaS Product · Bootstrap 5</sub><br/>
+      <a href="https://sayeed62135.github.io/tailor_app/">Live Demo</a> &middot; <a href="https://github.com/sayeed62135/tailor_app">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/shanin">
+        <img src="https://raw.githubusercontent.com/sayeed62135/shanin/main/docs/screenshot.png" alt="Shanin Group Apparel Manufacturing" width="100%" />
+      </a>
+      <br/>
+      <strong>Shanin Group</strong><br/>
+      <sub>Corporate · Apparel Manufacturing</sub><br/>
+      <a href="https://github.com/sayeed62135/shanin">Source</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/MKA">
+        <img src="https://raw.githubusercontent.com/sayeed62135/MKA/main/docs/screenshot.png" alt="MKA SPF Hatchery" width="100%" />
+      </a>
+      <br/>
+      <strong>MKA SPF Hatchery</strong><br/>
+      <sub>Editorial Corporate · Aquaculture</sub><br/>
+      <a href="https://github.com/sayeed62135/MKA">Source</a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/sayeed62135/Hadith-jassasah">
+        <img src="https://raw.githubusercontent.com/sayeed62135/Hadith-jassasah/main/docs/screenshot.png" alt="Hadith-e-Jassasah" width="100%" />
+      </a>
+      <br/>
+      <strong>Hadith-e-Jassasah</strong><br/>
+      <sub>Interactive Reading · Bengali</sub><br/>
+      <a href="https://sayeed62135.github.io/Hadith-jassasah/">Live Demo</a> &middot; <a href="https://github.com/sayeed62135/Hadith-jassasah">Source</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/sayeed62135?tab=repositories"><strong>Explore all 42 documented repositories &rarr;</strong></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Technology Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,mysql,js,ts,react,vite,html,css,tailwind,bootstrap,wordpress,git,vscode,linux&theme=dark&perline=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,mysql,js,ts,react,vite,html,css,tailwind,bootstrap,wordpress,git,vscode,linux&theme=light&perline=14" />
+    <img alt="Core Technology Stack Icons" src="https://skillicons.dev/icons?i=php,mysql,js,ts,react,vite,html,css,tailwind,bootstrap,wordpress,git,vscode,linux&theme=dark&perline=14" />
+  </picture>
+</p>
+
+| Domain | Technologies &amp; Capabilities |
+| :--- | :--- |
+| **Backend &amp; Core** | `PHP 8` · `Custom MVC` · `REST API` · `SQL` · `PL/SQL` · `JavaScript` |
+| **Databases &amp; Platforms** | `MySQL 8` · `Oracle Database` · `Oracle APEX` · `WordPress` |
+| **Frontend &amp; UI** | `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap 5` · `React` · `TypeScript` · `GSAP` · `Three.js` |
+| **Security &amp; Infrastructure** | `Ethical Hacking` · `Penetration Testing` · `Digital Forensics` · `MikroTik` · `Cloud Computing` · `RBAC` |
+| **Integrations &amp; Ops** | `bKash &amp; Card Gateways` · `Courier APIs` · `Domain &amp; Hosting` · `Server Configuration` · `Backups` · `Git` |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Activity &amp; Consistency
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sayeed62135&bg_color=0d1117&color=8b9bb0&line=38bdf8&point=10b981&area=true&area_color=0c2d48&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sayeed62135&bg_color=ffffff&color=475569&line=0284c7&point=059669&area=true&area_color=e0f2fe&hide_border=true" />
+    <img alt="Mohammad Sayeed GitHub Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sayeed62135&bg_color=0d1117&color=8b9bb0&line=38bdf8&point=10b981&area=true&area_color=0c2d48&hide_border=true" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sayeed62135&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8&sideLabels=8B9BB0&dates=64748B&currStreakNum=F1F5F9&sideNums=F1F5F9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sayeed62135&hide_border=true&background=F8FAFC&ring=0284C7&fire=059669&currStreakLabel=0284C7&sideLabels=475569&dates=64748B&currStreakNum=0F172A&sideNums=0F172A" />
+    <img alt="Mohammad Sayeed GitHub Streak" src="https://streak-stats.demolab.com?user=sayeed62135&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=10B981&currStreakLabel=38BDF8&sideLabels=8B9BB0&dates=64748B&currStreakNum=F1F5F9&sideNums=F1F5F9" />
+  </picture>
+</p>
+
+<br/>
+
+## Education &amp; Certifications
+
+- **Diploma in Cyber Security &amp; IT Infrastructure (DCSII)** — *Daffodil International Professional Training Institute (DIPTI), 2025–2026*  
+  Grade **A+** (`90% average · 448/500 · Top of Batch`)
+- **Dawra-e-Hadith (Equivalent to Master's Degree in Islamic Studies &amp; Arabic)** — *Al-Haiatul Ulya Lil-Jamiatil Qawmia Bangladesh, 2025*  
+  **First Division**
+- **Professional Web Design &amp; Development** — *UY Lab, 2023*
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                                FOOTER                                  -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Let's Build Something Secure &amp; Reliable — saiqbd.com" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </p>
